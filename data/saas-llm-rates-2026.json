@@ -1,0 +1,28 @@
+{
+  "source": "https://techcostcalc.com",
+  "mcpEndpoint": "https://techcostcalc.com/mcp",
+  "lastVerified": "2026-12-03",
+  "paymentAndMor": {
+    "stripeDiy": { "domesticPct": 2.9, "fixedUsd": 0.30, "intlExtraPct": 1.5, "fxExtraPct": 1.0, "billingPct": 0.7, "taxPct": 0.5 },
+    "polarSh": { "basePct": 4.0, "fixedUsd": 0.40, "intlExtraPct": 1.5, "type": "Merchant of Record" },
+    "paddle": { "basePct": 5.0, "fixedUsd": 0.50, "fxMarkupPct": 2.0, "type": "Merchant of Record" },
+    "paypalDomesticStandard": { "basePct": 3.49, "fixedUsd": 0.49 },
+    "paypalInternational": { "crossBorderExtraPct": 1.5, "fxSpreadPct": 3.5 },
+    "lemonSqueezyShutdownDate": "2027-03-31"
+  },
+  "cloudEgressPerGbUsd": {
+    "awsDataTransfer": 0.09,
+    "vercelFastDataTransfer": 0.15,
+    "digitalOceanOverage": 0.01,
+    "hetznerOverageEu": 0.0012,
+    "cloudflareWorkersR2": 0.0
+  },
+  "aiCodingIdesMonthlyUsd": {
+    "cursorPro": 20,
+    "cursorBusiness": 40,
+    "windsurfPro": 15,
+    "windsurfTeams": 30,
+    "githubCopilotBusiness": 19,
+    "claudeCodeMax": 100
+  }
+}
